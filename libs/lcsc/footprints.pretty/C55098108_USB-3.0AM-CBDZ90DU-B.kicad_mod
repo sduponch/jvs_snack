@@ -1,0 +1,103 @@
+(footprint "C55098108_USB-3.0AM-CBDZ90DU-B"
+	(version 20240108)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "JMEconn USB-3.0AM-CBDZ90DU-B, USB 3.0 Type-A plug, mid-mount (sinking board H1.9), full through-hole, LCSC C55098108. Drawn from datasheet (rev A/0 2023-06-01). Plug front points to +Y; PCB edge at Y=+2.70.")
+	(tags "USB 3.0 Type A plug male through hole mid-mount recessed C55098108")
+	(property "Reference" "REF**"
+		(at 0 -4.2 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB-3.0AM-CBDZ90DU-B"
+		(at 0 10 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C55098108.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "USB 3.0 Type-A plug, mid-mount, THT"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C55098108"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line (start -6.35 -1.04) (end 6.35 -1.04) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+	(fp_line (start -6.35 -1.04) (end -6.35 17.71) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+	(fp_line (start 6.35 -1.04) (end 6.35 17.71) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+	(fp_line (start -6.35 17.71) (end 6.35 17.71) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+	(fp_line (start -6.35 2.96) (end 6.35 2.96) (stroke (width 0.1) (type dash)) (layer "F.Fab"))
+	(fp_line (start -7.5 2.7) (end 7.5 2.7) (stroke (width 0.1) (type dash)) (layer "Dwgs.User"))
+	(fp_text user "PCB edge" (at 0 3.5 0) (layer "Dwgs.User")
+		(effects (font (size 0.6 0.6) (thickness 0.1)))
+	)
+	(fp_text user "${REFERENCE}" (at 0 7 0) (layer "F.Fab")
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(fp_line (start -6.46 -2.45) (end 6.46 -2.45) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -6.46 -2.45) (end -6.46 -2.1) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 6.46 -2.45) (end 6.46 -2.1) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 3 -2.75) (end 3.4 -3.15) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 3 -2.75) (end 2.6 -3.15) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_rect (start -7 -3.3) (end 7 18) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+	(pad "" np_thru_hole circle (at -2.25 0) (size 1 1) (drill 1) (layers "*.Cu" "*.Mask"))
+	(pad "" np_thru_hole circle (at 2.25 0) (size 1 1) (drill 1) (layers "*.Cu" "*.Mask"))
+	(pad "10" thru_hole oval (at -5.85 0) (size 1.5 3.8) (drill oval 0.9 2.63) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "10" thru_hole oval (at 5.85 0) (size 1.5 3.8) (drill oval 0.9 2.63) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "5" thru_hole oval (at -4 -1.28) (size 0.8 1.2) (drill 0.6 (offset 0 -0.07)) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "4" thru_hole oval (at -3 -1.28) (size 0.8 1.2) (drill 0.6 (offset 0 -0.07)) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "6" thru_hole oval (at -2 -1.28) (size 0.8 1.2) (drill 0.6 (offset 0 -0.07)) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "3" thru_hole oval (at -1 -1.28) (size 0.8 1.2) (drill 0.6 (offset 0 -0.07)) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "7" thru_hole oval (at 0 -1.28) (size 0.8 1.2) (drill 0.6 (offset 0 -0.07)) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "2" thru_hole oval (at 1 -1.28) (size 0.8 1.2) (drill 0.6 (offset 0 -0.07)) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "8" thru_hole oval (at 2 -1.28) (size 0.8 1.2) (drill 0.6 (offset 0 -0.07)) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "1" thru_hole oval (at 3 -1.28) (size 0.8 1.2) (drill 0.6 (offset 0 -0.07)) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+	(pad "9" thru_hole oval (at 4 -1.28) (size 0.8 1.2) (drill 0.6 (offset 0 -0.07)) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+)
